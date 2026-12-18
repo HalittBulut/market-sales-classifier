@@ -9,8 +9,8 @@ Market satış verilerinden müşteri kategorisini tahmin eden, **KNN** ve **Kar
 
 - **İki algoritma, sıfırdan:** k-En Yakın Komşu ve Karar Ağacı (derinlik ve bölme sınırı ayarlanabilir)
 - **Veri yükleme:** Excel (`.xlsx`) ve CSV
-- **Ön işleme:** eğitim verisine göre ölçekleme, test verisine aynı dönüşümü uygulama
-- **Değerlendirme:** doğruluk oranı, eğitim süresi ölçümü ve iki algoritmanın karşılaştırması
+- **Ön işleme:** eğitim verisine göre min-maks ölçekleme, test verisine aynı dönüşümü uygulama
+- **Değerlendirme:** doğruluk oranı, hata matrisi, eğitim süresi ölçümü ve iki algoritmanın karşılaştırması
 - Tekrar üretilebilir eğitim/test bölmesi (seed)
 - Karar ağacını metin olarak yazdırma
 - Swing arayüzü
